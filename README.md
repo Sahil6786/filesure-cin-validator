@@ -174,3 +174,9 @@ Prefix      Hyphen    Serial #
 3. **NIC Descriptions Omitted:** Without a version-tagged MCA/NIC dataset, displaying NIC-2008 descriptions for legacy CINs would misclassify historical entities.
 4. **Secondary-Reported Sub-RoC Codes:** Post–Feb 16, 2026 RoC office splits are officially gazetted, while exact 2-letter CIN prefixes (`MR`, `ME`, `DC`, `UW`, `WR`, plus `PN`, `TZ`) rely on secondary corporate-data sources.
 5. **Unsupported Identifiers:** Foreign Company Registration Numbers (`F0xxxx` — detected as `UNSUPPORTED_FORMAT_FCRN`), Foreign LLPINs (FLLPIN), PAN, TAN, GSTIN, and statutory corporations without CINs are out of scope.
+
+## Deployment
+
+Live Application: https://filesure-cin-validator.vercel.app/
+
+GitHub Repository: https://github.com/Sahil6786/filesure-cin-validator
